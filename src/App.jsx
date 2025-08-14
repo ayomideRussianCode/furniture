@@ -1,9 +1,15 @@
 
+import Hero from './components/layout/Hero'
+import NavBar from './components/layout/NavBar'
+import Range from './components/layout/Range'
+
 function App() {
   return (
-    <div>
-      <h1 className='bg-green-900'>hi</h1>
-    </div>
+    <>
+    <NavBar/>
+    <Hero/>
+    <Range/>
+    </>
   )
 }
 
